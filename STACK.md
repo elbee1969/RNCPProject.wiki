@@ -1,4 +1,10 @@
 ## Choix de la stack
+
+### GitHub
+Github permet de stocker et de partager le code réalisé.
+Il offre aussila possibilité de suivre pas à pas chaque étape de développement d’un programme. Des espaces de discussion permettent à tous les développeurs d’échanger sur chaque programme et contribution.
+
+
 ### Partie Front : Angular
 Angular est un framework à part entière et fournit donc nativement tout le nécessaire pour produire une application complète avec une configuration standard :
 * Configuration de build et d'optimisation complète.
