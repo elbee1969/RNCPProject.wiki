@@ -2,7 +2,8 @@
 
 ### GitHub
 Github permet de stocker et de partager le code réalisé.
-Il offre aussila possibilité de suivre pas à pas chaque étape de développement d’un programme. Des espaces de discussion permettent à tous les développeurs d’échanger sur chaque programme et contribution.
+Il offre aussi la possibilité de suivre pas à pas chaque étape de développement d’un programme.
+C’est un outil collaboratif avec des  espaces de discussion permettent à tous les développeurs d’échanger sur chaque programme et contribution.
 
 
 ### Partie Front : Angular
